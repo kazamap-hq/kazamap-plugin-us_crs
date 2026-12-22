@@ -1,0 +1,10 @@
+{
+    "id": "us_crs",
+    "apiVersion": 1,
+    "version": "0.1.0",
+    "kind": "crs",
+    "name": { "en_US": "U.S. coordinate systems", "ja_JP": "米国の測地系" },
+    "bbox": [[144, -15, 180, 72], [-180, -15, -64, 72]],
+    "license": "Apache-2.0",
+    "maintainers": [{ "name": "Tasuku Kazama", "github": "tasukaz" }]
+}
